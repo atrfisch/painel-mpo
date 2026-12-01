@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "30/11/2026 13:03",
+  "ultima_atualizacao": "01/12/2026 20:39",
   "fonte_temas": "oficial",
   "resumo": {
     "total_requerimentos": 176,
@@ -133,8 +133,8 @@
     "Trabalho e Emprego": 1
   },
   "comissoes": {
-    "MESA": 17,
-    "1SECM": 159
+    "MESA": 18,
+    "1SECM": 158
   },
   "situacoes": {
     "Apresentado, não enviado": 19,
@@ -158,10 +158,13 @@
       "autor": "Dep. Gustavo Gayer (-)",
       "comissao": "MESA",
       "tema": "Finanças Públicas e Orçamento",
-      "temas": [],
-      "tema_fonte": "reserva",
+      "temas": [
+        "Finanças Públicas e Orçamento",
+        "Economia"
+      ],
+      "tema_fonte": "oficial",
       "ementa": "Solicita informações ao Senhor Ministro do Planejamento e Orçamento, acerca da trajetória da dívida pública, das projeções fiscais para 2027 e dos efeitos esperados das medidas de ajuste previstas no Projeto de Lei Complementar nº 299/2026.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Designação de Relator(a)",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660372"
     },
@@ -1308,6 +1311,30 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
+      "numero": 8211,
+      "ano": 2025,
+      "autor": "Dep. Helio Lopes (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações à Ministra de Estado do Planejamento e Orçamento sobre a disponibilização de bases de dados abertas e registros de participação social referentes às obras de infraestrutura no Estado do Pará e no Município de Belém, que totalizaram R$ 2,8 bilhões, conforme apontamentos de baixa transparência realizados pela Transparência Internacional – Brasil.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598892"
+    },
+    {
+      "data": "19/12/2025",
+      "data_iso": "2025-12-19",
+      "mes_ano": "Dez/25",
+      "data_ult_mov_br": "19/05/2026",
+      "data_ult_mov_iso": "2026-05-19",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
       "numero": 8193,
       "ano": 2025,
       "autor": "Dep. Messias Donato (-)",
@@ -1322,30 +1349,6 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598744"
-    },
-    {
-      "data": "19/12/2025",
-      "data_iso": "2025-12-19",
-      "mes_ano": "Dez/25",
-      "data_ult_mov_br": "19/05/2026",
-      "data_ult_mov_iso": "2026-05-19",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 8211,
-      "ano": 2025,
-      "autor": "Dep. Helio Lopes (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações à Ministra de Estado do Planejamento e Orçamento sobre a disponibilização de bases de dados abertas e registros de participação social referentes às obras de infraestrutura no Estado do Pará e no Município de Belém, que totalizaram R$ 2,8 bilhões, conforme apontamentos de baixa transparência realizados pela Transparência Internacional – Brasil.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598892"
     },
     {
       "data": "16/12/2025",
@@ -1857,31 +1860,6 @@
       "data": "23/05/2025",
       "data_iso": "2025-05-23",
       "mes_ano": "Mai/25",
-      "data_ult_mov_br": "04/08/2025",
-      "data_ult_mov_iso": "2025-08-04",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 2991,
-      "ano": 2025,
-      "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito do contingenciamento de R$ 31,3 bilhões nos gastos do governo federal para 2025, com ênfase nas áreas afetadas e nos critérios adotados para a execução dessa medida.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515854"
-    },
-    {
-      "data": "23/05/2025",
-      "data_iso": "2025-05-23",
-      "mes_ano": "Mai/25",
       "data_ult_mov_br": "06/08/2025",
       "data_ult_mov_iso": "2025-08-06",
       "data_prazo_br": "—",
@@ -1902,6 +1880,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515981"
+    },
+    {
+      "data": "23/05/2025",
+      "data_iso": "2025-05-23",
+      "mes_ano": "Mai/25",
+      "data_ult_mov_br": "04/08/2025",
+      "data_ult_mov_iso": "2025-08-04",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 2991,
+      "ano": 2025,
+      "autor": "Dep. Gustavo Gayer (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito do contingenciamento de R$ 31,3 bilhões nos gastos do governo federal para 2025, com ênfase nas áreas afetadas e nos critérios adotados para a execução dessa medida.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515854"
     },
     {
       "data": "21/05/2025",
@@ -2013,31 +2016,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1930,
-      "ano": 2025,
-      "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Ciências Sociais e Humanas"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que o Instituto Brasileiro de Geografia e Estatística (IBGE) publicou um mapa-múndi invertido com o Brasil centralizado e o Hemisfério Sul acima do Norte, rompendo com a convenção cartográfica.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508198"
-    },
-    {
-      "data": "13/05/2025",
-      "data_iso": "2025-05-13",
-      "mes_ano": "Mai/25",
-      "data_ult_mov_br": "17/07/2025",
-      "data_ult_mov_iso": "2025-07-17",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 1936,
       "ano": 2025,
       "autor": "Dep. Rodrigo Valadares (-)",
@@ -2052,6 +2030,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508224"
+    },
+    {
+      "data": "13/05/2025",
+      "data_iso": "2025-05-13",
+      "mes_ano": "Mai/25",
+      "data_ult_mov_br": "17/07/2025",
+      "data_ult_mov_iso": "2025-07-17",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 1930,
+      "ano": 2025,
+      "autor": "Dep. Gustavo Gayer (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública",
+        "Ciências Sociais e Humanas"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que o Instituto Brasileiro de Geografia e Estatística (IBGE) publicou um mapa-múndi invertido com o Brasil centralizado e o Hemisfério Sul acima do Norte, rompendo com a convenção cartográfica.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508198"
     },
     {
       "data": "12/05/2025",
@@ -2182,31 +2185,6 @@
       "data": "11/04/2025",
       "data_iso": "2025-04-11",
       "mes_ano": "Abr/25",
-      "data_ult_mov_br": "11/06/2025",
-      "data_ult_mov_iso": "2025-06-11",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 1232,
-      "ano": 2025,
-      "autor": "Dep. Comissão de Fiscalização Financeira e Controle (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Cidades e Desenvolvimento Urbano"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, atinentes aos custos das Estatísticas do Instituto Brasileiro de Geografia e Estatística – IBGE, órgão vinculado ao Ministério.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497241"
-    },
-    {
-      "data": "11/04/2025",
-      "data_iso": "2025-04-11",
-      "mes_ano": "Abr/25",
       "data_ult_mov_br": "06/06/2025",
       "data_ult_mov_iso": "2025-06-06",
       "data_prazo_br": "—",
@@ -2229,29 +2207,29 @@
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497271"
     },
     {
-      "data": "27/03/2025",
-      "data_iso": "2025-03-27",
-      "mes_ano": "Mar/25",
-      "data_ult_mov_br": "06/06/2025",
-      "data_ult_mov_iso": "2025-06-06",
+      "data": "11/04/2025",
+      "data_iso": "2025-04-11",
+      "mes_ano": "Abr/25",
+      "data_ult_mov_br": "11/06/2025",
+      "data_ult_mov_iso": "2025-06-11",
       "data_prazo_br": "—",
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1032,
+      "numero": 1232,
       "ano": 2025,
-      "autor": "Dep. Carlos Jordy (-)",
+      "autor": "Dep. Comissão de Fiscalização Financeira e Controle (-)",
       "comissao": "1SECM",
-      "tema": "Economia",
+      "tema": "Administração Pública",
       "temas": [
-        "Economia",
-        "Finanças Públicas e Orçamento"
+        "Administração Pública",
+        "Cidades e Desenvolvimento Urbano"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita esclarecimentos à Excelentíssima Senhora Ministra do Planejamento e Orçamento, Simone Tebet, acerca da memória de cálculo que gerou valores da Medida Provisória nº 1.289/2025",
+      "ementa": "Solicita informações à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, atinentes aos custos das Estatísticas do Instituto Brasileiro de Geografia e Estatística – IBGE, órgão vinculado ao Ministério.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490452"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497241"
     },
     {
       "data": "27/03/2025",
@@ -2277,6 +2255,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490493"
+    },
+    {
+      "data": "27/03/2025",
+      "data_iso": "2025-03-27",
+      "mes_ano": "Mar/25",
+      "data_ult_mov_br": "06/06/2025",
+      "data_ult_mov_iso": "2025-06-06",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 1032,
+      "ano": 2025,
+      "autor": "Dep. Carlos Jordy (-)",
+      "comissao": "1SECM",
+      "tema": "Economia",
+      "temas": [
+        "Economia",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita esclarecimentos à Excelentíssima Senhora Ministra do Planejamento e Orçamento, Simone Tebet, acerca da memória de cálculo que gerou valores da Medida Provisória nº 1.289/2025",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490452"
     },
     {
       "data": "24/03/2025",
@@ -2306,31 +2309,6 @@
       "data": "21/03/2025",
       "data_iso": "2025-03-21",
       "mes_ano": "Mar/25",
-      "data_ult_mov_br": "23/05/2025",
-      "data_ult_mov_iso": "2025-05-23",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 965,
-      "ano": 2025,
-      "autor": "Dep. Laura Carneiro (-)",
-      "comissao": "1SECM",
-      "tema": "Finanças Públicas e Orçamento",
-      "temas": [
-        "Finanças Públicas e Orçamento",
-        "Saúde"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requeiro a V. Exª, com base no art. 50 da Constituição Federal, e na forma dos arts. 115 e 116 do Regimento Interno que, ouvida a Mesa, sejam solicitadas informações ao Ministro de Estado do Planejamento e Orçamento sobre a estimativa de impacto orçamentário e financeiro decorrente da aprovação do Projeto de Lei nº 2.543, de 2024, de autoria do Deputado Rafael Brito, que Institui a Política Nacional de Promoção ao Bem-Estar Coletivo e dá outras providências.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488502"
-    },
-    {
-      "data": "21/03/2025",
-      "data_iso": "2025-03-21",
-      "mes_ano": "Mar/25",
       "data_ult_mov_br": "12/05/2025",
       "data_ult_mov_iso": "2025-05-12",
       "data_prazo_br": "—",
@@ -2355,28 +2333,53 @@
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488507"
     },
     {
-      "data": "19/03/2025",
-      "data_iso": "2025-03-19",
+      "data": "21/03/2025",
+      "data_iso": "2025-03-21",
       "mes_ano": "Mar/25",
-      "data_ult_mov_br": "16/05/2025",
-      "data_ult_mov_iso": "2025-05-16",
+      "data_ult_mov_br": "23/05/2025",
+      "data_ult_mov_iso": "2025-05-23",
       "data_prazo_br": "—",
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 877,
+      "numero": 965,
       "ano": 2025,
-      "autor": "Dep. Cabo Gilberto Silva (-)",
+      "autor": "Dep. Laura Carneiro (-)",
       "comissao": "1SECM",
-      "tema": "Administração Pública",
+      "tema": "Finanças Públicas e Orçamento",
       "temas": [
-        "Administração Pública"
+        "Finanças Públicas e Orçamento",
+        "Saúde"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requerimento de Informação à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, sobre a destinação de R$ 750 milhões do Orçamento da União ao Movimento dos Trabalhadores Rurais Sem Terra (MST).",
+      "ementa": "Requeiro a V. Exª, com base no art. 50 da Constituição Federal, e na forma dos arts. 115 e 116 do Regimento Interno que, ouvida a Mesa, sejam solicitadas informações ao Ministro de Estado do Planejamento e Orçamento sobre a estimativa de impacto orçamentário e financeiro decorrente da aprovação do Projeto de Lei nº 2.543, de 2024, de autoria do Deputado Rafael Brito, que Institui a Política Nacional de Promoção ao Bem-Estar Coletivo e dá outras providências.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487602"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488502"
+    },
+    {
+      "data": "19/03/2025",
+      "data_iso": "2025-03-19",
+      "mes_ano": "Mar/25",
+      "data_ult_mov_br": "15/05/2025",
+      "data_ult_mov_iso": "2025-05-15",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 950,
+      "ano": 2025,
+      "autor": "Dep. Clarissa Tércio (-)",
+      "comissao": "1SECM",
+      "tema": "Finanças Públicas e Orçamento",
+      "temas": [
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações ao Ministério do Planejamento e Orçamento, sobre o ajuste na proposta orçamentária de 2025, que inclui um corte de R$ 7,7 bilhões no programa Bolsa Família.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487973"
     },
     {
       "data": "19/03/2025",
@@ -2406,25 +2409,25 @@
       "data": "19/03/2025",
       "data_iso": "2025-03-19",
       "mes_ano": "Mar/25",
-      "data_ult_mov_br": "15/05/2025",
-      "data_ult_mov_iso": "2025-05-15",
+      "data_ult_mov_br": "16/05/2025",
+      "data_ult_mov_iso": "2025-05-16",
       "data_prazo_br": "—",
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 950,
+      "numero": 877,
       "ano": 2025,
-      "autor": "Dep. Clarissa Tércio (-)",
+      "autor": "Dep. Cabo Gilberto Silva (-)",
       "comissao": "1SECM",
-      "tema": "Finanças Públicas e Orçamento",
+      "tema": "Administração Pública",
       "temas": [
-        "Finanças Públicas e Orçamento"
+        "Administração Pública"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requer informações ao Ministério do Planejamento e Orçamento, sobre o ajuste na proposta orçamentária de 2025, que inclui um corte de R$ 7,7 bilhões no programa Bolsa Família.",
+      "ementa": "Requerimento de Informação à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, sobre a destinação de R$ 750 milhões do Orçamento da União ao Movimento dos Trabalhadores Rurais Sem Terra (MST).",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487973"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487602"
     },
     {
       "data": "14/03/2025",
@@ -2630,30 +2633,6 @@
       "data": "11/02/2025",
       "data_iso": "2025-02-11",
       "mes_ano": "Fev/25",
-      "data_ult_mov_br": "15/04/2025",
-      "data_ult_mov_iso": "2025-04-15",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 334,
-      "ano": 2025,
-      "autor": "Dep. Filipe Barros (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita o envio de expediente ao Ministro de Estado de Planejamento e orçamento.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483503"
-    },
-    {
-      "data": "11/02/2025",
-      "data_iso": "2025-02-11",
-      "mes_ano": "Fev/25",
       "data_ult_mov_br": "24/04/2025",
       "data_ult_mov_iso": "2025-04-24",
       "data_prazo_br": "—",
@@ -2675,6 +2654,30 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483594"
+    },
+    {
+      "data": "11/02/2025",
+      "data_iso": "2025-02-11",
+      "mes_ano": "Fev/25",
+      "data_ult_mov_br": "15/04/2025",
+      "data_ult_mov_iso": "2025-04-15",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 334,
+      "ano": 2025,
+      "autor": "Dep. Filipe Barros (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita o envio de expediente ao Ministro de Estado de Planejamento e orçamento.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483503"
     },
     {
       "data": "05/02/2025",
@@ -2704,31 +2707,6 @@
       "data": "03/02/2025",
       "data_iso": "2025-02-03",
       "mes_ano": "Fev/25",
-      "data_ult_mov_br": "08/04/2025",
-      "data_ult_mov_iso": "2025-04-08",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 73,
-      "ano": 2025,
-      "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "1SECM",
-      "tema": "Economia",
-      "temas": [
-        "Economia",
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que o orçamento Publicitário do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) sextuplicou, gerando discussões sobre a destinação dos recursos.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482337"
-    },
-    {
-      "data": "03/02/2025",
-      "data_iso": "2025-02-03",
-      "mes_ano": "Fev/25",
       "data_ult_mov_br": "24/04/2025",
       "data_ult_mov_iso": "2025-04-24",
       "data_prazo_br": "—",
@@ -2748,6 +2726,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482345"
+    },
+    {
+      "data": "03/02/2025",
+      "data_iso": "2025-02-03",
+      "mes_ano": "Fev/25",
+      "data_ult_mov_br": "08/04/2025",
+      "data_ult_mov_iso": "2025-04-08",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 73,
+      "ano": 2025,
+      "autor": "Dep. Gustavo Gayer (-)",
+      "comissao": "MESA",
+      "tema": "Economia",
+      "temas": [
+        "Economia",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que o orçamento Publicitário do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) sextuplicou, gerando discussões sobre a destinação dos recursos.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482337"
     },
     {
       "data": "02/02/2025",
