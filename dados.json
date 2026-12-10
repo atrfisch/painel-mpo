@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "09/12/2026 16:03",
+  "ultima_atualizacao": "10/12/2026 17:50",
   "fonte_temas": "oficial",
   "resumo": {
     "total_requerimentos": 176,
@@ -133,8 +133,8 @@
     "Trabalho e Emprego": 1
   },
   "comissoes": {
-    "MESA": 17,
-    "1SECM": 159
+    "1SECM": 165,
+    "MESA": 11
   },
   "situacoes": {
     "Apresentado, não enviado": 19,
@@ -156,7 +156,7 @@
       "numero": 3076,
       "ano": 2026,
       "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Finanças Públicas e Orçamento",
       "temas": [
         "Finanças Públicas e Orçamento",
@@ -164,7 +164,7 @@
       ],
       "tema_fonte": "oficial",
       "ementa": "Solicita informações ao Senhor Ministro do Planejamento e Orçamento, acerca da trajetória da dívida pública, das projeções fiscais para 2027 e dos efeitos esperados das medidas de ajuste previstas no Projeto de Lei Complementar nº 299/2026.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660372"
     },
@@ -181,7 +181,7 @@
       "numero": 3052,
       "ano": 2026,
       "autor": "Dep. André Fernandes (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Finanças Públicas e Orçamento",
       "temas": [
         "Finanças Públicas e Orçamento",
@@ -189,7 +189,7 @@
       ],
       "tema_fonte": "oficial",
       "ementa": "Requer que o Ministério do Planejamento e Orçamento preste esclarecimentos sobre a real capacidade do Projeto de Lei Complementar nº 299/2026, denominado “Plano Moretti”, de conter o avanço da dívida pública, bem como apresente os estudos, as projeções e os cálculos que sustentam as medidas propostas, esclarecendo se o Governo Federal pretende adotar novas medidas de ajuste fiscal e quais serão seus possíveis impactos sobre a população brasileira.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659242"
     },
@@ -206,14 +206,14 @@
       "numero": 2910,
       "ano": 2026,
       "autor": "Dep. Bacelar (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
       ],
       "tema_fonte": "oficial",
       "ementa": "Requer informações ao Ministro de Estado do Planejamento e Orçamento sobre os dados populacionais de Salvador e de municípios da Bahia produzidos pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651341"
     },
@@ -230,7 +230,7 @@
       "numero": 2849,
       "ano": 2026,
       "autor": "Dep. Capitão Alden (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Finanças Públicas e Orçamento",
       "temas": [
         "Finanças Públicas e Orçamento",
@@ -238,7 +238,7 @@
       ],
       "tema_fonte": "oficial",
       "ementa": "Requer informações ao Ministro de Estado do Planejamento e Orçamento acerca dos fundamentos técnicos, econômicos, fiscais e administrativos da Portaria GM/MPO nº 485, de 27 de outubro de 2026, especialmente quanto ao cancelamento de dotações orçamentárias no valor de R$ 5.166.437.497,00.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649536"
     },
@@ -255,7 +255,7 @@
       "numero": 2804,
       "ano": 2026,
       "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Viação, Transporte e Mobilidade",
       "temas": [
         "Viação, Transporte e Mobilidade",
@@ -264,7 +264,7 @@
       ],
       "tema_fonte": "oficial",
       "ementa": "Requer informações ao Ministério do Planejamento e Orçamento acerca dos estudos técnicos, impactos orçamentários e critérios de financiamento da proposta de emenda à Constituição destinada à implementação da tarifa zero no transporte público coletivo.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648830"
     },
@@ -281,7 +281,7 @@
       "numero": 2783,
       "ano": 2026,
       "autor": "Dep. Coronel Fernanda (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Finanças Públicas e Orçamento",
       "temas": [
         "Finanças Públicas e Orçamento",
@@ -290,7 +290,7 @@
       ],
       "tema_fonte": "oficial",
       "ementa": "Requer informações ao Senhor Bruno Moretti, Ministro de Estado do Planejamento e Orçamento, acerca dos aspectos orçamentários e financeiros da subvenção econômica ao óleo diesel autorizada pela Medida Provisória nº 1.391, de 11 de setembro de 2026, em especial do valor adicional concedido exclusivamente aos importadores pela Portaria MF nº 3.082, de 13 de outubro de 2026.",
-      "status": "Em Tramitação",
+      "status": "Aguardando Envio ao Executivo",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648523"
     },
