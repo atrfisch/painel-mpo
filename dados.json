@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "12/12/2026 17:54",
+  "ultima_atualizacao": "13/12/2026 17:09",
   "fonte_temas": "oficial",
   "resumo": {
     "total_requerimentos": 177,
@@ -77,8 +77,8 @@
     "Dep. Rodolfo Nogueira (-)": 2,
     "Dep. Roberto Monteiro Pai (-)": 1,
     "Dep. Julia Zanatta (-)": 1,
-    "Dep. Cabo Gilberto Silva (-)": 4,
     "Dep. Luiz Carlos Hauly (-)": 3,
+    "Dep. Cabo Gilberto Silva (-)": 4,
     "Dep. Dr. Frederico (-)": 1,
     "Dep. Helio Lopes (-)": 2,
     "Dep. Capitão Alberto Neto (-)": 8,
@@ -135,8 +135,8 @@
     "Trabalho e Emprego": 1
   },
   "comissoes": {
-    "MESA": 37,
-    "1SECM": 140
+    "MESA": 12,
+    "1SECM": 165
   },
   "situacoes": {
     "Apresentado, não enviado": 19,
@@ -430,6 +430,30 @@
       "data": "12/08/2026",
       "data_iso": "2026-08-12",
       "mes_ano": "Ago/26",
+      "data_ult_mov_br": "—",
+      "data_ult_mov_iso": "",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 2380,
+      "ano": 2026,
+      "autor": "Dep. José Medeiros (-)",
+      "comissao": "1SECM",
+      "tema": "Finanças Públicas e Orçamento",
+      "temas": [
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações à Ministra de Estado do Planejamento e Orçamento acerca da distribuição dos limites de pagamento entre os órgãos do Poder Executivo Federal, da reprogramação financeira decorrente da restrição de aproximadamente R$ 105,5 bilhões identificada pela Consultoria de Orçamentos do Senado Federal e dos impactos específicos sobre as ações orçamentárias dos Ministérios da Saúde e da Educação.",
+      "status": "Aguardando Providências Internas",
+      "situacao_grupo": "Apresentado, não enviado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643029"
+    },
+    {
+      "data": "12/08/2026",
+      "data_iso": "2026-08-12",
+      "mes_ano": "Ago/26",
       "data_ult_mov_br": "11/11/2026",
       "data_ult_mov_iso": "2026-11-11",
       "data_prazo_br": "11/12/2026",
@@ -450,30 +474,6 @@
       "status": "Aguardando Resposta",
       "situacao_grupo": "Aguardando resposta",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643261"
-    },
-    {
-      "data": "12/08/2026",
-      "data_iso": "2026-08-12",
-      "mes_ano": "Ago/26",
-      "data_ult_mov_br": "—",
-      "data_ult_mov_iso": "",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 2380,
-      "ano": 2026,
-      "autor": "Dep. José Medeiros (-)",
-      "comissao": "1SECM",
-      "tema": "Finanças Públicas e Orçamento",
-      "temas": [
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer informações à Ministra de Estado do Planejamento e Orçamento acerca da distribuição dos limites de pagamento entre os órgãos do Poder Executivo Federal, da reprogramação financeira decorrente da restrição de aproximadamente R$ 105,5 bilhões identificada pela Consultoria de Orçamentos do Senado Federal e dos impactos específicos sobre as ações orçamentárias dos Ministérios da Saúde e da Educação.",
-      "status": "Aguardando Providências Internas",
-      "situacao_grupo": "Apresentado, não enviado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643029"
     },
     {
       "data": "04/08/2026",
@@ -563,30 +563,6 @@
       "data_prazo_iso": "2027-01-08",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 2089,
-      "ano": 2026,
-      "autor": "Dep. Adriana Ventura (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer informações ao Ministro de Estado do Planejamento e Orçamento, Sr. Bruno Moretti, sobre processos de dispensa e designação, critérios de chefia, manifestações recebidas e riscos à independência técnica do IBGE.",
-      "status": "Aguardando Resposta",
-      "situacao_grupo": "Aguardando resposta",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636504"
-    },
-    {
-      "data": "01/07/2026",
-      "data_iso": "2026-07-01",
-      "mes_ano": "Jul/26",
-      "data_ult_mov_br": "09/12/2026",
-      "data_ult_mov_iso": "2026-12-09",
-      "data_prazo_br": "08/01/2027",
-      "data_prazo_iso": "2027-01-08",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 2081,
       "ano": 2026,
       "autor": "Dep. Adriana Ventura (-)",
@@ -601,6 +577,30 @@
       "status": "Aguardando Resposta",
       "situacao_grupo": "Aguardando resposta",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636496"
+    },
+    {
+      "data": "01/07/2026",
+      "data_iso": "2026-07-01",
+      "mes_ano": "Jul/26",
+      "data_ult_mov_br": "09/12/2026",
+      "data_ult_mov_iso": "2026-12-09",
+      "data_prazo_br": "08/01/2027",
+      "data_prazo_iso": "2027-01-08",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 2089,
+      "ano": 2026,
+      "autor": "Dep. Adriana Ventura (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações ao Ministro de Estado do Planejamento e Orçamento, Sr. Bruno Moretti, sobre processos de dispensa e designação, critérios de chefia, manifestações recebidas e riscos à independência técnica do IBGE.",
+      "status": "Aguardando Resposta",
+      "situacao_grupo": "Aguardando resposta",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636504"
     },
     {
       "data": "22/06/2026",
@@ -636,6 +636,32 @@
       "data_prazo_iso": "2027-01-08",
       "casa": "Câmara",
       "sigla": "RIC",
+      "numero": 1853,
+      "ano": 2026,
+      "autor": "Dep. Gustavo Gayer (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública",
+        "Economia",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações ao Senhor Ministro do Planejamento e Orçamento, acerca dos critérios técnicos, impactos setoriais e medidas de planejamento relacionadas ao bloqueio de R$ 24 bilhões no Orçamento Geral da União de 2026, destinado à acomodação da expansão das despesas obrigatórias e ao cumprimento das regras fiscais vigentes.",
+      "status": "Aguardando Resposta",
+      "situacao_grupo": "Aguardando resposta",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633313"
+    },
+    {
+      "data": "17/06/2026",
+      "data_iso": "2026-06-17",
+      "mes_ano": "Jun/26",
+      "data_ult_mov_br": "09/12/2026",
+      "data_ult_mov_iso": "2026-12-09",
+      "data_prazo_br": "08/01/2027",
+      "data_prazo_iso": "2027-01-08",
+      "casa": "Câmara",
+      "sigla": "RIC",
       "numero": 1859,
       "ano": 2026,
       "autor": "Dep. Evair Vieira de Melo (-)",
@@ -652,32 +678,6 @@
       "status": "Aguardando Resposta",
       "situacao_grupo": "Aguardando resposta",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633394"
-    },
-    {
-      "data": "17/06/2026",
-      "data_iso": "2026-06-17",
-      "mes_ano": "Jun/26",
-      "data_ult_mov_br": "09/12/2026",
-      "data_ult_mov_iso": "2026-12-09",
-      "data_prazo_br": "08/01/2027",
-      "data_prazo_iso": "2027-01-08",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 1853,
-      "ano": 2026,
-      "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Economia",
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações ao Senhor Ministro do Planejamento e Orçamento, acerca dos critérios técnicos, impactos setoriais e medidas de planejamento relacionadas ao bloqueio de R$ 24 bilhões no Orçamento Geral da União de 2026, destinado à acomodação da expansão das despesas obrigatórias e ao cumprimento das regras fiscais vigentes.",
-      "status": "Aguardando Resposta",
-      "situacao_grupo": "Aguardando resposta",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633313"
     },
     {
       "data": "03/06/2026",
@@ -765,31 +765,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1415,
-      "ano": 2026,
-      "autor": "Dep. Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 221, de 2019, do Senhor Reginaldo Lopes, que \"altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos\", e apensada (-)",
-      "comissao": "1SECM",
-      "tema": "Economia",
-      "temas": [
-        "Economia",
-        "Trabalho e Emprego"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer estudos ao Ministério do Planejamento e Orçamento por meio Instituto de Pesquisa Econômica Aplicada acerca dos impactos econômicos e sociais das propostas de alteração da jornada de trabalho.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626317"
-    },
-    {
-      "data": "20/05/2026",
-      "data_iso": "2026-05-20",
-      "mes_ano": "Mai/26",
-      "data_ult_mov_br": "23/07/2026",
-      "data_ult_mov_iso": "2026-07-23",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 1414,
       "ano": 2026,
       "autor": "Dep. Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 221, de 2019, do Senhor Reginaldo Lopes, que \"altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos\", e apensada (-)",
@@ -804,6 +779,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626316"
+    },
+    {
+      "data": "20/05/2026",
+      "data_iso": "2026-05-20",
+      "mes_ano": "Mai/26",
+      "data_ult_mov_br": "23/07/2026",
+      "data_ult_mov_iso": "2026-07-23",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 1415,
+      "ano": 2026,
+      "autor": "Dep. Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 221, de 2019, do Senhor Reginaldo Lopes, que \"altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos\", e apensada (-)",
+      "comissao": "1SECM",
+      "tema": "Economia",
+      "temas": [
+        "Economia",
+        "Trabalho e Emprego"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer estudos ao Ministério do Planejamento e Orçamento por meio Instituto de Pesquisa Econômica Aplicada acerca dos impactos econômicos e sociais das propostas de alteração da jornada de trabalho.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626317"
     },
     {
       "data": "18/05/2026",
@@ -840,32 +840,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1253,
-      "ano": 2026,
-      "autor": "Dep. Zé Trovão (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Saúde",
-        "Trabalho e Emprego"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer o encaminhamento de solicitação de informações ao Ministério do Planejamento e Orçamento acerca de dados estatísticos sobre jornada de trabalho e estrutura ocupacional no Brasil.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623532"
-    },
-    {
-      "data": "11/05/2026",
-      "data_iso": "2026-05-11",
-      "mes_ano": "Mai/26",
-      "data_ult_mov_br": "30/06/2026",
-      "data_ult_mov_iso": "2026-06-30",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 1251,
       "ano": 2026,
       "autor": "Dep. Zé Trovão (-)",
@@ -882,8 +856,8 @@
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623530"
     },
     {
-      "data": "08/05/2026",
-      "data_iso": "2026-05-08",
+      "data": "11/05/2026",
+      "data_iso": "2026-05-11",
       "mes_ano": "Mai/26",
       "data_ult_mov_br": "30/06/2026",
       "data_ult_mov_iso": "2026-06-30",
@@ -891,21 +865,21 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1240,
+      "numero": 1253,
       "ano": 2026,
-      "autor": "Dep. Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 221, de 2019, do Senhor Reginaldo Lopes, que \"altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos\", e apensada (-)",
+      "autor": "Dep. Zé Trovão (-)",
       "comissao": "1SECM",
-      "tema": "Economia",
+      "tema": "Administração Pública",
       "temas": [
-        "Economia",
-        "Finanças Públicas e Orçamento",
+        "Administração Pública",
+        "Saúde",
         "Trabalho e Emprego"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requer ao Ministério do Planejamento e Orçamento a solicitação de dados ao IBGE e ao IPEA sobre informalidade no mercado de trabalho e renda real do trabalhador, com foco no risco de aumento da informalidade decorrente da redução da jornada.",
+      "ementa": "Requer o encaminhamento de solicitação de informações ao Ministério do Planejamento e Orçamento acerca de dados estatísticos sobre jornada de trabalho e estrutura ocupacional no Brasil.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623288"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623532"
     },
     {
       "data": "08/05/2026",
@@ -932,6 +906,32 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623287"
+    },
+    {
+      "data": "08/05/2026",
+      "data_iso": "2026-05-08",
+      "mes_ano": "Mai/26",
+      "data_ult_mov_br": "30/06/2026",
+      "data_ult_mov_iso": "2026-06-30",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 1240,
+      "ano": 2026,
+      "autor": "Dep. Comissão Especial destinada a proferir parecer à Proposta de Emenda à Constituição nº 221, de 2019, do Senhor Reginaldo Lopes, que \"altera o Art. 7º inciso XII da constituição Federal, reduzindo a jornada de trabalho a 36 horas semanais em 10 anos\", e apensada (-)",
+      "comissao": "1SECM",
+      "tema": "Economia",
+      "temas": [
+        "Economia",
+        "Finanças Públicas e Orçamento",
+        "Trabalho e Emprego"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer ao Ministério do Planejamento e Orçamento a solicitação de dados ao IBGE e ao IPEA sobre informalidade no mercado de trabalho e renda real do trabalhador, com foco no risco de aumento da informalidade decorrente da redução da jornada.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623288"
     },
     {
       "data": "30/04/2026",
@@ -1017,30 +1017,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 354,
-      "ano": 2026,
-      "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Senhora Ministra do Planejamento e Orçamento, acerca de recentes reestruturações administrativas, exonerações, alegações de represálias internas e medidas de governança adotadas no âmbito do Instituto Brasileiro de Geografia e Estatística (IBGE), bem como esclarecimentos sobre os critérios de nomeação da Presidência da autarquia.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605342"
-    },
-    {
-      "data": "27/02/2026",
-      "data_iso": "2026-02-27",
-      "mes_ano": "Fev/26",
-      "data_ult_mov_br": "26/05/2026",
-      "data_ult_mov_iso": "2026-05-26",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 348,
       "ano": 2026,
       "autor": "Dep. Roberto Monteiro Pai (-)",
@@ -1055,6 +1031,30 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605293"
+    },
+    {
+      "data": "27/02/2026",
+      "data_iso": "2026-02-27",
+      "mes_ano": "Fev/26",
+      "data_ult_mov_br": "26/05/2026",
+      "data_ult_mov_iso": "2026-05-26",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 354,
+      "ano": 2026,
+      "autor": "Dep. Gustavo Gayer (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações a Senhora Ministra do Planejamento e Orçamento, acerca de recentes reestruturações administrativas, exonerações, alegações de represálias internas e medidas de governança adotadas no âmbito do Instituto Brasileiro de Geografia e Estatística (IBGE), bem como esclarecimentos sobre os critérios de nomeação da Presidência da autarquia.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605342"
     },
     {
       "data": "13/02/2026",
@@ -1090,6 +1090,30 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
+      "numero": 206,
+      "ano": 2026,
+      "autor": "Dep. Messias Donato (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações a Excelentíssima Senhora Ministra de Estado do Planejamento e Orçamento acerca das recentes mudanças (demissões, exonerações e pedidos de desligamento) ocorridas no Instituto Brasileiro de Geografia e Estatística (IBGE), especialmente em áreas diretamente relacionadas às Contas Nacionais, responsáveis pelo cálculo do PIB, às vésperas da divulgação do resultado do Produto Interno Bruto (PIB) do Brasil de 2025.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602919"
+    },
+    {
+      "data": "12/02/2026",
+      "data_iso": "2026-02-12",
+      "mes_ano": "Fev/26",
+      "data_ult_mov_br": "26/05/2026",
+      "data_ult_mov_iso": "2026-05-26",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
       "numero": 209,
       "ano": 2026,
       "autor": "Dep. Messias Donato (-)",
@@ -1104,30 +1128,6 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602940"
-    },
-    {
-      "data": "12/02/2026",
-      "data_iso": "2026-02-12",
-      "mes_ano": "Fev/26",
-      "data_ult_mov_br": "26/05/2026",
-      "data_ult_mov_iso": "2026-05-26",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 206,
-      "ano": 2026,
-      "autor": "Dep. Messias Donato (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer informações a Excelentíssima Senhora Ministra de Estado do Planejamento e Orçamento acerca das recentes mudanças (demissões, exonerações e pedidos de desligamento) ocorridas no Instituto Brasileiro de Geografia e Estatística (IBGE), especialmente em áreas diretamente relacionadas às Contas Nacionais, responsáveis pelo cálculo do PIB, às vésperas da divulgação do resultado do Produto Interno Bruto (PIB) do Brasil de 2025.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602919"
     },
     {
       "data": "06/02/2026",
@@ -1187,31 +1187,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 91,
-      "ano": 2026,
-      "autor": "Dep. Cabo Gilberto Silva (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requerimento de Informação à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, sobre a crise institucional no IBGE.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600685"
-    },
-    {
-      "data": "03/02/2026",
-      "data_iso": "2026-02-03",
-      "mes_ano": "Fev/26",
-      "data_ult_mov_br": "19/05/2026",
-      "data_ult_mov_iso": "2026-05-19",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 71,
       "ano": 2026,
       "autor": "Dep. Luiz Carlos Hauly (-)",
@@ -1229,8 +1204,8 @@
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600366"
     },
     {
-      "data": "02/02/2026",
-      "data_iso": "2026-02-02",
+      "data": "03/02/2026",
+      "data_iso": "2026-02-03",
       "mes_ano": "Fev/26",
       "data_ult_mov_br": "19/05/2026",
       "data_ult_mov_iso": "2026-05-19",
@@ -1238,9 +1213,9 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 69,
+      "numero": 91,
       "ano": 2026,
-      "autor": "Dep. Dr. Frederico (-)",
+      "autor": "Dep. Cabo Gilberto Silva (-)",
       "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
@@ -1248,10 +1223,10 @@
         "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requer informações à Exma. Sra. Ministra de Estado do Planejamento e Orçamento acerca da crise institucional no Instituto Brasileiro de Geografia e Estatística (IBGE), suas motivações, consequências e possíveis impactos na produção e divulgação de dados estatísticos oficiais, em especial do Produto Interno Bruto (PIB).",
+      "ementa": "Requerimento de Informação à Ministra do Planejamento e Orçamento, Sra. Simone Tebet, sobre a crise institucional no IBGE.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600318"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600685"
     },
     {
       "data": "02/02/2026",
@@ -1263,20 +1238,20 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 25,
+      "numero": 2,
       "ano": 2026,
       "autor": "Dep. Gustavo Gayer (-)",
       "comissao": "1SECM",
-      "tema": "Administração Pública",
+      "tema": "Educação",
       "temas": [
-        "Administração Pública",
+        "Educação",
         "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita a Sr.ª Ministra do Planejamento e Orçamento, informações, estudos técnicos, projeções fiscais e documentos oficiais relativos à rigidez orçamentária, à evolução das despesas obrigatórias, aos investimentos públicos federais e à sustentabilidade do Novo Arcabouço Fiscal.",
+      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, acerca dos critérios, estudos técnicos, decisões de alocação e remanejamento orçamentário que resultaram na redução de recursos destinados às políticas de alfabetização e ensino em tempo integral, concomitantemente à ampliação expressiva do Programa Pé-de-Meia no orçamento do Ministério da Educação.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600013"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599967"
     },
     {
       "data": "02/02/2026",
@@ -1315,20 +1290,45 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 2,
+      "numero": 25,
       "ano": 2026,
       "autor": "Dep. Gustavo Gayer (-)",
       "comissao": "1SECM",
-      "tema": "Educação",
+      "tema": "Administração Pública",
       "temas": [
-        "Educação",
+        "Administração Pública",
         "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, acerca dos critérios, estudos técnicos, decisões de alocação e remanejamento orçamentário que resultaram na redução de recursos destinados às políticas de alfabetização e ensino em tempo integral, concomitantemente à ampliação expressiva do Programa Pé-de-Meia no orçamento do Ministério da Educação.",
+      "ementa": "Solicita a Sr.ª Ministra do Planejamento e Orçamento, informações, estudos técnicos, projeções fiscais e documentos oficiais relativos à rigidez orçamentária, à evolução das despesas obrigatórias, aos investimentos públicos federais e à sustentabilidade do Novo Arcabouço Fiscal.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599967"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600013"
+    },
+    {
+      "data": "02/02/2026",
+      "data_iso": "2026-02-02",
+      "mes_ano": "Fev/26",
+      "data_ult_mov_br": "19/05/2026",
+      "data_ult_mov_iso": "2026-05-19",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 69,
+      "ano": 2026,
+      "autor": "Dep. Dr. Frederico (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações à Exma. Sra. Ministra de Estado do Planejamento e Orçamento acerca da crise institucional no Instituto Brasileiro de Geografia e Estatística (IBGE), suas motivações, consequências e possíveis impactos na produção e divulgação de dados estatísticos oficiais, em especial do Produto Interno Bruto (PIB).",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600318"
     },
     {
       "data": "19/12/2025",
@@ -2819,7 +2819,7 @@
       "numero": 4673,
       "ano": 2024,
       "autor": "Dep. Carlos Jordy (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -2843,7 +2843,7 @@
       "numero": 4629,
       "ano": 2024,
       "autor": "Dep. Rodrigo Valadares (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -2867,7 +2867,7 @@
       "numero": 4621,
       "ano": 2024,
       "autor": "Dep. André Figueiredo (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -2891,7 +2891,7 @@
       "numero": 4595,
       "ano": 2024,
       "autor": "Dep. Sâmia Bomfim (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -2915,7 +2915,7 @@
       "numero": 4551,
       "ano": 2024,
       "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -2936,19 +2936,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 4222,
+      "numero": 4220,
       "ano": 2024,
-      "autor": "Dep. Laura Carneiro (-)",
-      "comissao": "MESA",
-      "tema": "Finanças Públicas e Orçamento",
+      "autor": "Dep. Chico Alencar (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
       "temas": [
-        "Finanças Públicas e Orçamento"
+        "Administração Pública"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requeiro a V. Exª., com base no art. 50 da Constituição Federal, e na forma dos arts. 115 e 116 do Regimento Interno que, ouvida a Mesa, sejam solicitadas informações à Ministra do Planejamento e Orçamento estimativa de impacto orçamentário e financeiro decorrente da aprovação do Projeto de Lei nº 3.760/2021, que institui o mês “ABRIL AZUL” como o mês da família acolhedora, como forma de conscientização e incentivo ao acolhimento familiar de crianças e adolescentes, e do substitutivo ao projeto de lei, adotado pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+      "ementa": "Requer informações à Sra. Simone Tebet, Ministra de Estado do Planejamento e Orçamento a respeito da criação da Fundação IBGE+.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470912"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470898"
     },
     {
       "data": "21/11/2024",
@@ -2960,19 +2960,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 4220,
+      "numero": 4222,
       "ano": 2024,
-      "autor": "Dep. Chico Alencar (-)",
-      "comissao": "MESA",
-      "tema": "Administração Pública",
+      "autor": "Dep. Laura Carneiro (-)",
+      "comissao": "1SECM",
+      "tema": "Finanças Públicas e Orçamento",
       "temas": [
-        "Administração Pública"
+        "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Requer informações à Sra. Simone Tebet, Ministra de Estado do Planejamento e Orçamento a respeito da criação da Fundação IBGE+.",
+      "ementa": "Requeiro a V. Exª., com base no art. 50 da Constituição Federal, e na forma dos arts. 115 e 116 do Regimento Interno que, ouvida a Mesa, sejam solicitadas informações à Ministra do Planejamento e Orçamento estimativa de impacto orçamentário e financeiro decorrente da aprovação do Projeto de Lei nº 3.760/2021, que institui o mês “ABRIL AZUL” como o mês da família acolhedora, como forma de conscientização e incentivo ao acolhimento familiar de crianças e adolescentes, e do substitutivo ao projeto de lei, adotado pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470898"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470912"
     },
     {
       "data": "18/11/2024",
@@ -2987,7 +2987,7 @@
       "numero": 4191,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3013,7 +3013,7 @@
       "numero": 4061,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3078,30 +3078,6 @@
       "data": "16/10/2024",
       "data_iso": "2024-10-16",
       "mes_ano": "Out/24",
-      "data_ult_mov_br": "02/12/2024",
-      "data_ult_mov_iso": "2024-12-02",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 3705,
-      "ano": 2024,
-      "autor": "Dep. Capitão Alberto Neto (-)",
-      "comissao": "1SECM",
-      "tema": "Finanças Públicas e Orçamento",
-      "temas": [
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer da Excelentíssima Ministra do Planejamento e Orçamento, Senhora Simone Tebet, informações acerca dos gastos públicos no Brasil.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462735"
-    },
-    {
-      "data": "16/10/2024",
-      "data_iso": "2024-10-16",
-      "mes_ano": "Out/24",
       "data_ult_mov_br": "05/12/2024",
       "data_ult_mov_iso": "2024-12-05",
       "data_prazo_br": "—",
@@ -3122,6 +3098,30 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462714"
+    },
+    {
+      "data": "16/10/2024",
+      "data_iso": "2024-10-16",
+      "mes_ano": "Out/24",
+      "data_ult_mov_br": "02/12/2024",
+      "data_ult_mov_iso": "2024-12-02",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 3705,
+      "ano": 2024,
+      "autor": "Dep. Capitão Alberto Neto (-)",
+      "comissao": "1SECM",
+      "tema": "Finanças Públicas e Orçamento",
+      "temas": [
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer da Excelentíssima Ministra do Planejamento e Orçamento, Senhora Simone Tebet, informações acerca dos gastos públicos no Brasil.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462735"
     },
     {
       "data": "10/10/2024",
@@ -3177,26 +3177,49 @@
       "data": "03/10/2024",
       "data_iso": "2024-10-03",
       "mes_ano": "Out/24",
+      "data_ult_mov_br": "—",
+      "data_ult_mov_iso": "",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 3552,
+      "ano": 2024,
+      "autor": "Dep. Nikolas Ferreira (-)",
+      "comissao": "MESA",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre a viagem da Primeira-Dama ao Catar, realizada em setembro de 2024.",
+      "status": "Aguardando Designação de Relator(a)",
+      "situacao_grupo": "Apresentado, não enviado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459856"
+    },
+    {
+      "data": "03/10/2024",
+      "data_iso": "2024-10-03",
+      "mes_ano": "Out/24",
       "data_ult_mov_br": "02/12/2024",
       "data_ult_mov_iso": "2024-12-02",
       "data_prazo_br": "—",
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 3561,
+      "numero": 3553,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
       "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
-        "Administração Pública",
-        "Finanças Públicas e Orçamento"
+        "Administração Pública"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre a solicitação de R$ 201,3 milhões para o Itamaraty, incluindo R$ 8,5 milhões para a viagem presidencial à ONU, em meio à crise financeira decorrente dos cortes orçamentários.",
+      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre os gastos realizados pelo governo federal nas comemorações do 7 de Setembro de 2024, realizada na Esplanada dos Ministérios.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459868"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459857"
     },
     {
       "data": "03/10/2024",
@@ -3232,43 +3255,44 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 3553,
+      "numero": 3561,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
       "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
-        "Administração Pública"
+        "Administração Pública",
+        "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre os gastos realizados pelo governo federal nas comemorações do 7 de Setembro de 2024, realizada na Esplanada dos Ministérios.",
+      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre a solicitação de R$ 201,3 milhões para o Itamaraty, incluindo R$ 8,5 milhões para a viagem presidencial à ONU, em meio à crise financeira decorrente dos cortes orçamentários.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459857"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459868"
     },
     {
-      "data": "03/10/2024",
-      "data_iso": "2024-10-03",
+      "data": "02/10/2024",
+      "data_iso": "2024-10-02",
       "mes_ano": "Out/24",
-      "data_ult_mov_br": "—",
-      "data_ult_mov_iso": "",
+      "data_ult_mov_br": "02/12/2024",
+      "data_ult_mov_iso": "2024-12-02",
       "data_prazo_br": "—",
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 3552,
+      "numero": 3541,
       "ano": 2024,
-      "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
-      "tema": "Administração Pública",
+      "autor": "Dep. Silvia Waiãpi (-)",
+      "comissao": "1SECM",
+      "tema": "Finanças Públicas e Orçamento",
       "temas": [
-        "Administração Pública"
+        "Finanças Públicas e Orçamento"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento informações sobre a viagem da Primeira-Dama ao Catar, realizada em setembro de 2024.",
-      "status": "Aguardando Designação de Relator(a)",
-      "situacao_grupo": "Apresentado, não enviado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459856"
+      "ementa": "Requer informações do Ministério do Planejamento e Orçamento, sobre a trajetória da dívida brasileira sob o governo Lula.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459780"
     },
     {
       "data": "02/10/2024",
@@ -3294,30 +3318,6 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459825"
-    },
-    {
-      "data": "02/10/2024",
-      "data_iso": "2024-10-02",
-      "mes_ano": "Out/24",
-      "data_ult_mov_br": "02/12/2024",
-      "data_ult_mov_iso": "2024-12-02",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 3541,
-      "ano": 2024,
-      "autor": "Dep. Silvia Waiãpi (-)",
-      "comissao": "1SECM",
-      "tema": "Finanças Públicas e Orçamento",
-      "temas": [
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer informações do Ministério do Planejamento e Orçamento, sobre a trajetória da dívida brasileira sob o governo Lula.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459780"
     },
     {
       "data": "26/09/2024",
@@ -3354,19 +3354,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 3492,
+      "numero": 3488,
       "ano": 2024,
-      "autor": "Dep. Gustavo Gayer (-)",
+      "autor": "Dep. Luiz Philippe de Orleans e Bragança (-)",
       "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que os servidores do instituto brasileiro de geografia e estatística (IBGE), pedem a exoneração do presidente da instituição, devido a alegações de abusos e má gestão.",
+      "ementa": "Solicita à Sra. Simone Tebet, Ministra do Planejamento e Orçamento, informações acerca da criação da Fundação IBGE+.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459189"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459139"
     },
     {
       "data": "25/09/2024",
@@ -3403,19 +3403,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 3488,
+      "numero": 3492,
       "ano": 2024,
-      "autor": "Dep. Luiz Philippe de Orleans e Bragança (-)",
+      "autor": "Dep. Gustavo Gayer (-)",
       "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita à Sra. Simone Tebet, Ministra do Planejamento e Orçamento, informações acerca da criação da Fundação IBGE+.",
+      "ementa": "Solicita informações a Sr.ª Ministra do Planejamento e Orçamento, a respeito da notícia que os servidores do instituto brasileiro de geografia e estatística (IBGE), pedem a exoneração do presidente da instituição, devido a alegações de abusos e má gestão.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459139"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459189"
     },
     {
       "data": "19/09/2024",
@@ -3446,30 +3446,6 @@
       "data": "03/09/2024",
       "data_iso": "2024-09-03",
       "mes_ano": "Set/24",
-      "data_ult_mov_br": "05/12/2024",
-      "data_ult_mov_iso": "2024-12-05",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
-      "numero": 3343,
-      "ano": 2024,
-      "autor": "Dep. Amom Mandel (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requer informações ao Ministério do Planejamento e Orçamento acerca da execução de recursos destinados ao Instituto Brasileiro de Geografia e Estatística (IBGE).",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456442"
-    },
-    {
-      "data": "03/09/2024",
-      "data_iso": "2024-09-03",
-      "mes_ano": "Set/24",
       "data_ult_mov_br": "—",
       "data_ult_mov_iso": "",
       "data_prazo_br": "—",
@@ -3489,6 +3465,30 @@
       "status": "Aguardando Designação de Relator(a)",
       "situacao_grupo": "Apresentado, não enviado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456440"
+    },
+    {
+      "data": "03/09/2024",
+      "data_iso": "2024-09-03",
+      "mes_ano": "Set/24",
+      "data_ult_mov_br": "05/12/2024",
+      "data_ult_mov_iso": "2024-12-05",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 3343,
+      "ano": 2024,
+      "autor": "Dep. Amom Mandel (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requer informações ao Ministério do Planejamento e Orçamento acerca da execução de recursos destinados ao Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456442"
     },
     {
       "data": "26/08/2024",
@@ -3554,7 +3554,7 @@
       "numero": 2225,
       "ano": 2024,
       "autor": "Dep. Capitão Alberto Neto (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3580,7 +3580,7 @@
       "numero": 2111,
       "ano": 2024,
       "autor": "Dep. Adriana Ventura (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3605,7 +3605,7 @@
       "numero": 1999,
       "ano": 2024,
       "autor": "Dep. Celso Russomanno (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3627,19 +3627,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1979,
+      "numero": 1978,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
-      "tema": "Previdência e Assistência Social",
+      "comissao": "1SECM",
+      "tema": "Educação",
       "temas": [
-        "Previdência e Assistência Social"
+        "Educação"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita a Sra. Ministra de Estado do Planejamento e Orçamento, Simone Tebet, informações sobre a alteração dos dados da Previdência Social para reduzir a projeção de despesas com benefícios em cerca de R$12 bilhões.",
+      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento esclarecimentos sobre o novo Atlas Geográfico Escolar publicado neste ano pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443603"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443601"
     },
     {
       "data": "26/06/2024",
@@ -3651,19 +3651,19 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1978,
+      "numero": 1979,
       "ano": 2024,
       "autor": "Dep. Nikolas Ferreira (-)",
-      "comissao": "MESA",
-      "tema": "Educação",
+      "comissao": "1SECM",
+      "tema": "Previdência e Assistência Social",
       "temas": [
-        "Educação"
+        "Previdência e Assistência Social"
       ],
       "tema_fonte": "oficial",
-      "ementa": "Solicita à Ministra de Estado do Planejamento e Orçamento esclarecimentos sobre o novo Atlas Geográfico Escolar publicado neste ano pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+      "ementa": "Solicita a Sra. Ministra de Estado do Planejamento e Orçamento, Simone Tebet, informações sobre a alteração dos dados da Previdência Social para reduzir a projeção de despesas com benefícios em cerca de R$12 bilhões.",
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443601"
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443603"
     },
     {
       "data": "25/06/2024",
@@ -3678,7 +3678,7 @@
       "numero": 1929,
       "ano": 2024,
       "autor": "Dep. Amom Mandel (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3703,7 +3703,7 @@
       "numero": 1682,
       "ano": 2024,
       "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3753,7 +3753,7 @@
       "numero": 1417,
       "ano": 2024,
       "autor": "Dep. Gustavo Gayer (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Cidades e Desenvolvimento Urbano",
       "temas": [
         "Cidades e Desenvolvimento Urbano",
@@ -3779,7 +3779,7 @@
       "numero": 1409,
       "ano": 2024,
       "autor": "Dep. Amom Mandel (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3805,7 +3805,7 @@
       "numero": 1207,
       "ano": 2024,
       "autor": "Dep. Chris Tonietto (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Defesa e Segurança",
       "temas": [
         "Defesa e Segurança",
@@ -3833,7 +3833,7 @@
       "numero": 1180,
       "ano": 2024,
       "autor": "Dep. Adriana Ventura (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3858,7 +3858,7 @@
       "numero": 1155,
       "ano": 2024,
       "autor": "Dep. Comissão de Fiscalização Financeira e Controle (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
@@ -3879,36 +3879,10 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 1093,
-      "ano": 2024,
-      "autor": "Dep. Fernanda Melchionna (-)",
-      "comissao": "MESA",
-      "tema": "Educação",
-      "temas": [
-        "Educação",
-        "Finanças Públicas e Orçamento",
-        "Saúde"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Requerimento de informações à Ministra do Planejamento e Orçamento do Brasil, Sra. Simone Tebet, sobre os estudos relativos às alterações dos mínimos constitucionais para gastos com saúde e educação, a compatibilidade das atuais regras para os pisos da saúde e educação com o regime fiscal estabelecido pela Lei Complementar nº 200, de 30 de agosto de 2023 (Novo Arcabouço Fiscal), e as projeções fiscais para os pisos que foram consideradas na elaboração do Projeto da Lei de Diretrizes Orçamentárias (PLDO) para o ano de 2025.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428538"
-    },
-    {
-      "data": "22/04/2024",
-      "data_iso": "2024-04-22",
-      "mes_ano": "Abr/24",
-      "data_ult_mov_br": "05/11/2024",
-      "data_ult_mov_iso": "2024-11-05",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 1089,
       "ano": 2024,
       "autor": "Dep. Capitão Alberto Neto (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública",
@@ -3920,6 +3894,32 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428528"
+    },
+    {
+      "data": "22/04/2024",
+      "data_iso": "2024-04-22",
+      "mes_ano": "Abr/24",
+      "data_ult_mov_br": "05/11/2024",
+      "data_ult_mov_iso": "2024-11-05",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 1093,
+      "ano": 2024,
+      "autor": "Dep. Fernanda Melchionna (-)",
+      "comissao": "1SECM",
+      "tema": "Educação",
+      "temas": [
+        "Educação",
+        "Finanças Públicas e Orçamento",
+        "Saúde"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Requerimento de informações à Ministra do Planejamento e Orçamento do Brasil, Sra. Simone Tebet, sobre os estudos relativos às alterações dos mínimos constitucionais para gastos com saúde e educação, a compatibilidade das atuais regras para os pisos da saúde e educação com o regime fiscal estabelecido pela Lei Complementar nº 200, de 30 de agosto de 2023 (Novo Arcabouço Fiscal), e as projeções fiscais para os pisos que foram consideradas na elaboração do Projeto da Lei de Diretrizes Orçamentárias (PLDO) para o ano de 2025.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428538"
     },
     {
       "data": "01/04/2024",
@@ -3934,7 +3934,7 @@
       "numero": 781,
       "ano": 2024,
       "autor": "Dep. Paulo Guedes (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Defesa e Segurança",
       "temas": [
         "Defesa e Segurança",
@@ -3981,31 +3981,6 @@
       "data_prazo_iso": "",
       "casa": "Câmara",
       "sigla": "RIC",
-      "numero": 461,
-      "ano": 2024,
-      "autor": "Dep. Daniela Reinehr (-)",
-      "comissao": "1SECM",
-      "tema": "Administração Pública",
-      "temas": [
-        "Administração Pública",
-        "Finanças Públicas e Orçamento"
-      ],
-      "tema_fonte": "oficial",
-      "ementa": "Solicita informações a Excelentíssima Senhora Simone Nassar Tebet, Ministra de Estado do Planejamento e Orçamento, a respeito dos graves indícios de irregularidades na gestão dos precatórios pelo atual governo, presidido por Luiz Inácio Lula da Silva.",
-      "status": "Aguardando Remessa ao Arquivo",
-      "situacao_grupo": "Arquivado",
-      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419717"
-    },
-    {
-      "data": "06/03/2024",
-      "data_iso": "2024-03-06",
-      "mes_ano": "Mar/24",
-      "data_ult_mov_br": "23/05/2024",
-      "data_ult_mov_iso": "2024-05-23",
-      "data_prazo_br": "—",
-      "data_prazo_iso": "",
-      "casa": "Câmara",
-      "sigla": "RIC",
       "numero": 426,
       "ano": 2024,
       "autor": "Dep. Gustavo Gayer (-)",
@@ -4020,6 +3995,31 @@
       "status": "Aguardando Remessa ao Arquivo",
       "situacao_grupo": "Arquivado",
       "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419430"
+    },
+    {
+      "data": "06/03/2024",
+      "data_iso": "2024-03-06",
+      "mes_ano": "Mar/24",
+      "data_ult_mov_br": "23/05/2024",
+      "data_ult_mov_iso": "2024-05-23",
+      "data_prazo_br": "—",
+      "data_prazo_iso": "",
+      "casa": "Câmara",
+      "sigla": "RIC",
+      "numero": 461,
+      "ano": 2024,
+      "autor": "Dep. Daniela Reinehr (-)",
+      "comissao": "1SECM",
+      "tema": "Administração Pública",
+      "temas": [
+        "Administração Pública",
+        "Finanças Públicas e Orçamento"
+      ],
+      "tema_fonte": "oficial",
+      "ementa": "Solicita informações a Excelentíssima Senhora Simone Nassar Tebet, Ministra de Estado do Planejamento e Orçamento, a respeito dos graves indícios de irregularidades na gestão dos precatórios pelo atual governo, presidido por Luiz Inácio Lula da Silva.",
+      "status": "Aguardando Remessa ao Arquivo",
+      "situacao_grupo": "Arquivado",
+      "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419717"
     },
     {
       "data": "05/03/2024",
@@ -4059,7 +4059,7 @@
       "numero": 24,
       "ano": 2024,
       "autor": "Dep. Adriana Ventura (-)",
-      "comissao": "MESA",
+      "comissao": "1SECM",
       "tema": "Administração Pública",
       "temas": [
         "Administração Pública"
